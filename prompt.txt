@@ -1,0 +1,39 @@
+1. Use Live Video from Phone as CCTV
+IP Webcam (Android Only)
+ Real-Time Face Recognition?
+Yes, you can process live stream frames in Python
+Overview: What We’ll Code for the Demo
+Here’s a breakdown of all major components we’ll implement:
+
+1. Live CCTV Feed via Phone
+Connect to phone using IP Webcam Pro.
+
+Capture video frames in Python using OpenCV.
+
+2. Real-Time Face Recognition
+Compare faces in frame against known missing persons (stored in NeonDB or local folder).
+
+Log matches with confidence levels.
+
+3. Vehicle Recognition (Optional for Demo)
+Simulate number plate + car model detection using test images.
+
+(We can integrate OpenALPR or YOLO models later.)
+
+4. Alert Trigger System
+When match is found, show real-time alert in Streamlit.
+
+store event in local.
+
+5. Streamlit Dashboard
+View:
+
+Live feed (latest frame)
+
+Match logs
+
+Manually search a person
+
+Upload photo for side-view/ear testing
+
+ 
